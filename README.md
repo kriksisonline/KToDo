@@ -34,8 +34,8 @@ Each user's tasks are encrypted with a key derived client-side from their userna
 Requires Docker and Docker Compose.
 
 ```bash
-git clone <repo>
-cd <repo>
+git clone https://github.com/kriksisonline/KToDo.git
+cd KToDo
 docker compose up --build
 ```
 
