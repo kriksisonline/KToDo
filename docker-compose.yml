@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: ./back
+    container_name: todo_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - sqlite_data:/app/db
+    restart: unless-stopped
+
+  frontend:
+    build: ./front
+    container_name: todo_frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  sqlite_data:
